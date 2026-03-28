@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kopi Nusantara | Seduhan Hangat Tradisi</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="loader" class="loader-container">
+        <div class="coffee-loader"><i class="fas fa-coffee"></i></div>
+        <p>Menyeduh pengalaman...</p>
+    </div>
+
+    <div id="toast-container" class="toast-container"></div>
+
+    <nav id="navbar" class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">Kopi <span>Nusantara</span></a>
+            <ul class="nav-links">
+                <li><a href="#home">Beranda</a></li>
+                <li><a href="#about">Tentang</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#testimonials">Testimoni</a></li>
+            </ul>
+            <div class="nav-icons">
+                <button id="theme-toggle" title="Ganti Tema"><i class="fas fa-moon"></i></button>
+                <button id="cart-toggle" title="Keranjang">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span id="cart-badge" class="cart-badge">0</span>
+                </button>
+                <button id="mobile-menu" class="mobile-menu-btn"><i class="fas fa-bars"></i></button>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Cita Rasa Kopi <br> <span>Asli Indonesia</span></h1>
+            <p>Sajian modern dengan sentuhan hangat tradisi. Temukan inspirasimu di setiap sesapnya.</p>
+            <a href="#menu" class="btn btn-primary">Pesan Sekarang</a>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="section-header">
+            <h2>Tentang Kami</h2>
+            <p>Warung Kopi untuk Generasi Masa Kini</p>
+        </div>
+        <div class="about-content">
+            <div class="about-img">
+                <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=800&q=80" alt="Suasana Cafe">
+            </div>
+            <div class="about-text">
+                <h3>Lebih dari sekadar tempat ngopi.</h3>
+                <p>Kopi Nusantara hadir untuk membawa biji kopi terbaik dari seluruh pelosok negeri ke dalam cangkir Anda. Dikemas dalam suasana minimalis dan modern, kami adalah rumah kedua bagi para pecinta kopi, pekerja kreatif, dan anak muda yang mencari kehangatan.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="menu" class="menu">
+        <div class="section-header">
+            <h2>Menu Kami</h2>
+            <p>Pilih racikan favoritmu</p>
+        </div>
+        
+        <div class="filter-container">
+            <button class="filter-btn active" data-filter="all">Semua</button>
+            <button class="filter-btn" data-filter="kopi">Kopi</button>
+            <button class="filter-btn" data-filter="non-kopi">Non Kopi</button>
+            <button class="filter-btn" data-filter="makanan">Makanan</button>
+        </div>
+
+        <div id="product-grid" class="product-grid">
+            </div>
+    </section>
+
+    <section id="testimonials" class="testimonials">
+        <div class="section-header">
+            <h2>Kata Mereka</h2>
+        </div>
+        <div class="testi-grid">
+            <div class="testi-card">
+                <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                <p>"Kopi Tubruk Gula Arennya juara! Suasana cafenya juga enak banget buat nugas."</p>
+                <h4>- Budi, Mahasiswa</h4>
+            </div>
+            <div class="testi-card">
+                <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i></div>
+                <p>"Pelayanan ramah, rasa premium dengan harga yang masuk akal. Roti bakarnya wajib dicoba."</p>
+                <h4>- Sarah, Freelancer</h4>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <h3>Kopi Nusantara</h3>
+                <p>Menyeduh cerita sejak 2024.</p>
+            </div>
+            <div class="footer-social">
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Kopi Nusantara. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <div id="cart-sidebar" class="cart-sidebar">
+        <div class="cart-header">
+            <h3>Keranjang Saya</h3>
+            <button id="close-cart" class="close-btn"><i class="fas fa-times"></i></button>
+        </div>
+        
+        <div id="cart-items" class="cart-items">
+            </div>
+        
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span id="total-price">Rp 0</span>
+            </div>
+            
+            <form id="checkout-form" class="checkout-form">
+                <h4>Informasi Pemesanan</h4>
+                <input type="text" id="cust-name" placeholder="Nama Lengkap" required>
+                <input type="text" id="cust-phone" placeholder="No. WhatsApp" required>
+                <textarea id="cust-address" placeholder="Alamat Pengiriman (Opsional untuk Dine-in)" rows="2"></textarea>
+                <button type="submit" class="btn btn-whatsapp">
+                    <i class="fab fa-whatsapp"></i> Pesan via WhatsApp
+                </button>
+            </form>
+        </div>
+    </div>
+    <div id="cart-overlay" class="cart-overlay"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
